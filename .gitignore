@@ -3,3 +3,9 @@ data/*.jsonl
 __pycache__/
 
 ancien_jalon1/
+
+__pycache__/
+.ipynb_checkpoints/
+spark-warehouse/
+.Trash-0/
+.venv/
